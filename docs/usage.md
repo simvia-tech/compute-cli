@@ -175,7 +175,7 @@ def stress(state, simulation_id):
 # pyproject.toml of the beam CLI
 [project]
 name = "beam-cli"
-dependencies = ["compute-cli @ git+https://github.com/simvia-tech/compute-cli.git"]
+dependencies = ["compute-cli"]
 
 [project.scripts]
 beam = "beam_cli:main"   # name the script like the app: messages say `beam login`

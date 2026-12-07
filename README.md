@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/logo-simvia.svg" alt="Simvia Logo" width="50%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/simvia-tech/compute-cli/main/assets/logo-simvia.svg" alt="Simvia Logo" width="50%" /></p>
 
 <p align="center">
   <a href="https://github.com/simvia-tech/compute-cli/releases"><img src="https://img.shields.io/badge/version-0.9.0-blue" alt="Version" /></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License" /></a>
+  <a href="https://github.com/simvia-tech/compute-cli/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License" /></a>
 </p>
 
 # compute-cli
@@ -16,7 +16,7 @@ Command line interface and Python client of the [Simvia](https://simvia.tech) co
 Python 3.10 or later, with [pipx](https://pipx.pypa.io):
 
 ```bash
-pipx install git+https://github.com/simvia-tech/compute-cli.git
+pipx install compute-cli
 ```
 
 ## Usage
@@ -44,7 +44,7 @@ sim = client.run("beam", {"young_modulus": 210000, "mesh": "mesh.med"}, files={"
 print(client.result(sim["id"]))
 ```
 
-Configuration, scripting, rate limit, the Python client and building your own CLI are in [docs/usage.md](docs/usage.md).
+Configuration, scripting, rate limit, the Python client and building your own CLI are in [docs/usage.md](https://github.com/simvia-tech/compute-cli/blob/main/docs/usage.md).
 
 ## Development
 
@@ -57,7 +57,7 @@ uv run mypy
 
 ## Contributing
 
-Issues and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md).
+Issues and pull requests are welcome: see [CONTRIBUTING.md](https://github.com/simvia-tech/compute-cli/blob/main/CONTRIBUTING.md) and our [Code of Conduct](https://github.com/simvia-tech/compute-cli/blob/main/CODE_OF_CONDUCT.md).
 
 Thanks to the contributors:
 
@@ -65,7 +65,7 @@ Thanks to the contributors:
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](https://github.com/simvia-tech/compute-cli/blob/main/LICENSE).
 
 ## Contact Us
 
