@@ -1,6 +1,6 @@
 """Python client and command line interface of the Simvia compute platform API."""
 
-__version__ = "0.9.0"
+__version__ = "0.10.0"
 
 
 class ComputeCliError(Exception):

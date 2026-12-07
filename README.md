@@ -1,7 +1,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/simvia-tech/compute-cli/main/assets/logo-simvia.svg" alt="Simvia Logo" width="50%" /></p>
 
 <p align="center">
-  <a href="https://github.com/simvia-tech/compute-cli/releases"><img src="https://img.shields.io/badge/version-0.9.0-blue" alt="Version" /></a>
+  <a href="https://github.com/simvia-tech/compute-cli/releases"><img src="https://img.shields.io/badge/version-0.10.0-blue" alt="Version" /></a>
   <a href="https://github.com/simvia-tech/compute-cli/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License" /></a>
 </p>
 
